@@ -1,3 +1,4 @@
+//for better runtime results
 class Solution {
     public int[] getConcatenation(int[] nums) {
         
